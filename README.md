@@ -1,4 +1,5 @@
 # en16931-guard
+**Live browser tool (0B egress):** https://gorkempaydar.github.io/en16931-guard/
 
 Deterministic, zero-egress pre-flight diagnostic utility for European electronic invoices (**UBL 2.1** and **UN/CEFACT CII D16B**).
 
